@@ -1,0 +1,57 @@
+{
+  "tribunal": "tjap",
+  "advogados": [
+    {
+      "nome": "GABRIELA DE SOUZA MARTINS",
+      "processos": [
+        "0002477-63.2022.8.03.0002",
+        "0005182-76.2018.8.03.0001",
+        "0009234-76.2022.8.03.0001",
+        "0031241-28.2023.8.03.0001"
+      ],
+      "foto": "fotos/GABRIELA DE SOUZA MARTINS.png"
+    },
+    {
+      "nome": "HELEN MAIANE SANCHES COSTA",
+      "processos": [
+        "0024043-42.2020.8.03.0001",
+        "0031241-28.2023.8.03.0001",
+        "0036426-91.2016.8.03.0001"
+      ],
+      "foto": "fotos/HELEN MAIANE SANCHES COSTA.png"
+    },
+    {
+      "nome": "JEAN PEREIRA DA SILVA",
+      "processos": [
+        "0002477-63.2022.8.03.0002",
+        "0031241-28.2023.8.03.0001",
+        "0038020-09.2017.8.03.0001"
+      ],
+      "foto": "fotos/JEAN PEREIRA DA SILVA.png"
+    },
+    {
+      "nome": "LUAN CARLOS GENTIL VASCONCELOS",
+      "processos": [
+        "0009234-76.2022.8.03.0001",
+        "0024043-42.2020.8.03.0001",
+        "0038020-09.2017.8.03.0001"
+      ],
+      "foto": "fotos/LUAN CARLOS GENTIL VASCONCELOS.png"
+    },
+    {
+      "nome": "TAYMA CRISTINA DA SILVA NEGREIROS",
+      "processos": [
+        "0005182-76.2018.8.03.0001"
+      ],
+      "foto": "fotos/TAYMA CRISTINA DA SILVA NEGREIROS.png"
+    },
+    {
+      "nome": "WALTHER DE SOUZA NETO",
+      "processos": [
+        "0033050-34.2015.8.03.0001",
+        "0048953-12.2015.8.03.0001"
+      ],
+      "foto": "fotos/WALTHER DE SOUZA NETO.png"
+    }
+  ]
+}
